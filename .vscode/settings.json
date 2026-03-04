@@ -1,0 +1,16 @@
+{
+    "C_Cpp.default.compilerPath": "C:/Users/lenovo/.platformio/packages/toolchain-atmelavr/bin/avr-gcc.exe",
+    "C_Cpp.default.cStandard": "gnu11",
+    "C_Cpp.default.cppStandard": "gnu++11",
+    "clangd.arguments": [
+        "--log=verbose",
+        "--pretty",
+        "--all-scopes-completion",
+        "--recovery-ast",
+        "--clang-tidy",
+        "--cross-file-rename",
+        "--suggest-missing-includes",
+        "--header-insertion=iwyu",
+        "--query-driver=C:/Users/lenovo/.platformio/packages/toolchain-atmelavr/bin/avr-*.exe"
+    ]
+}
